@@ -19,6 +19,9 @@ from email_assistant.utils import show_graph
 
 
 app = FastAPI()
+@app.get("/health")
+def health_check():
+    return {"status": "healthy"}
 
 @app.get("/")
 def main():
